@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "updatedAt": "2026-12-28",
+  "basePath": "./packs",
+  "packs": [
+    {
+      "code": "ru-RU",
+      "name": "Russian",
+      "flag": "🇷🇺",
+      "version": 2,
+      "title": "Travel & Daily Dialogues Pack",
+      "description": "Verified Russian Q&A expansion with linked syllables, endings, and vocab highlights.",
+      "itemCount": 3,
+      "sizeKb": 6,
+      "superOnly": true,
+      "path": "ru-RU-v2.json"
+    }
+  ]
+}
