@@ -1,0 +1,318 @@
+{
+  "languageCode": "ru-RU",
+  "version": 2,
+  "title": "Travel & Daily Dialogues Pack",
+  "items": [
+    {
+      "id": "ru-pro-1",
+      "topic": "Travel",
+      "difficulty": "A1",
+      "question_native": "Сколько стоит билет до центра?",
+      "question_en": "How much does a ticket to the center cost?",
+      "question_words": [
+        {
+          "word": "Сколько",
+          "pron": "SKOL-ko",
+          "syl_pairs": [
+            { "native_seg": "Сколь", "latin_syl": "SKOL" },
+            { "native_seg": "ко", "latin_syl": "ko" }
+          ],
+          "meaning": "how much",
+          "role": "grammar"
+        },
+        {
+          "word": "стоит",
+          "pron": "STO-it",
+          "syl_pairs": [
+            { "native_seg": "сто", "latin_syl": "STO" },
+            { "native_seg": "ит", "latin_syl": "it" }
+          ],
+          "meaning": "costs",
+          "role": "vocab"
+        },
+        {
+          "word": "билет",
+          "pron": "bi-LET",
+          "syl_pairs": [
+            { "native_seg": "би", "latin_syl": "bi" },
+            { "native_seg": "лет", "latin_syl": "LET" }
+          ],
+          "meaning": "ticket",
+          "role": "vocab"
+        },
+        {
+          "word": "до",
+          "pron": "do",
+          "syl_pairs": [{ "native_seg": "до", "latin_syl": "do" }],
+          "meaning": "to",
+          "role": "grammar"
+        },
+        {
+          "word": "центра",
+          "pron": "TSEN-tra",
+          "syl_pairs": [
+            { "native_seg": "цен", "latin_syl": "TSEN" },
+            { "native_seg": "тра", "latin_syl": "tra" }
+          ],
+          "meaning": "the center",
+          "role": "vocab",
+          "ending_note": {
+            "end_chars": "а",
+            "tag": "of",
+            "meaning": "Genitive masc. ending \"-а\" after \"до\" (= to / up to the center)"
+          }
+        }
+      ],
+      "answer_native": "Билет стоит сто рублей.",
+      "answer_en": "The ticket costs one hundred rubles.",
+      "answer_words": [
+        {
+          "word": "Билет",
+          "pron": "bi-LET",
+          "syl_pairs": [
+            { "native_seg": "Би", "latin_syl": "bi" },
+            { "native_seg": "лет", "latin_syl": "LET" }
+          ],
+          "meaning": "ticket",
+          "role": "vocab"
+        },
+        {
+          "word": "стоит",
+          "pron": "STO-it",
+          "syl_pairs": [
+            { "native_seg": "сто", "latin_syl": "STO" },
+            { "native_seg": "ит", "latin_syl": "it" }
+          ],
+          "meaning": "costs",
+          "role": "vocab"
+        },
+        {
+          "word": "сто",
+          "pron": "sto",
+          "syl_pairs": [{ "native_seg": "сто", "latin_syl": "sto" }],
+          "meaning": "one hundred",
+          "role": "vocab"
+        },
+        {
+          "word": "рублей",
+          "pron": "rub-LEY",
+          "syl_pairs": [
+            { "native_seg": "руб", "latin_syl": "rub" },
+            { "native_seg": "лей", "latin_syl": "LEY" }
+          ],
+          "meaning": "rubles",
+          "role": "vocab",
+          "ending_note": {
+            "end_chars": "ей",
+            "tag": "pl",
+            "meaning": "Genitive plural ending \"-ей\" used after numbers like 100"
+          }
+        }
+      ],
+      "vocab_highlights": [
+        { "word": "билет", "pron": "bi-LET", "meaning": "ticket" },
+        { "word": "стоит", "pron": "STO-it", "meaning": "costs" },
+        { "word": "центр", "pron": "tsentr", "meaning": "city center" }
+      ]
+    },
+    {
+      "id": "ru-pro-2",
+      "topic": "Food",
+      "difficulty": "A1",
+      "question_native": "Можно меню, пожалуйста?",
+      "question_en": "May I have the menu, please?",
+      "question_words": [
+        {
+          "word": "Можно",
+          "pron": "MOZH-no",
+          "syl_pairs": [
+            { "native_seg": "Мож", "latin_syl": "MOZH" },
+            { "native_seg": "но", "latin_syl": "no" }
+          ],
+          "meaning": "may I have",
+          "role": "grammar"
+        },
+        {
+          "word": "меню",
+          "pron": "me-NYU",
+          "syl_pairs": [
+            { "native_seg": "ме", "latin_syl": "me" },
+            { "native_seg": "ню", "latin_syl": "NYU" }
+          ],
+          "meaning": "menu",
+          "role": "vocab"
+        },
+        {
+          "word": "пожалуйста",
+          "pron": "po-ZHA-luy-sta",
+          "syl_pairs": [
+            { "native_seg": "по", "latin_syl": "po" },
+            { "native_seg": "жа", "latin_syl": "ZHA" },
+            { "native_seg": "луй", "latin_syl": "luy" },
+            { "native_seg": "ста", "latin_syl": "sta" }
+          ],
+          "meaning": "please",
+          "role": "vocab"
+        }
+      ],
+      "answer_native": "Конечно, вот ваше меню.",
+      "answer_en": "Of course, here is your menu.",
+      "answer_words": [
+        {
+          "word": "Конечно",
+          "pron": "ka-NESH-no",
+          "syl_pairs": [
+            { "native_seg": "Ко", "latin_syl": "ka" },
+            { "native_seg": "неч", "latin_syl": "NESH" },
+            { "native_seg": "но", "latin_syl": "no" }
+          ],
+          "meaning": "of course",
+          "role": "vocab"
+        },
+        {
+          "word": "вот",
+          "pron": "vot",
+          "syl_pairs": [{ "native_seg": "вот", "latin_syl": "vot" }],
+          "meaning": "here is",
+          "role": "grammar"
+        },
+        {
+          "word": "ваше",
+          "pron": "VA-she",
+          "syl_pairs": [
+            { "native_seg": "ва", "latin_syl": "VA" },
+            { "native_seg": "ше", "latin_syl": "she" }
+          ],
+          "meaning": "your",
+          "role": "grammar"
+        },
+        {
+          "word": "меню",
+          "pron": "me-NYU",
+          "syl_pairs": [
+            { "native_seg": "ме", "latin_syl": "me" },
+            { "native_seg": "ню", "latin_syl": "NYU" }
+          ],
+          "meaning": "menu",
+          "role": "vocab"
+        }
+      ],
+      "vocab_highlights": [
+        { "word": "меню", "pron": "me-NYU", "meaning": "menu" },
+        { "word": "пожалуйста", "pron": "po-ZHA-luy-sta", "meaning": "please" },
+        { "word": "конечно", "pron": "ka-NESH-no", "meaning": "of course" }
+      ]
+    },
+    {
+      "id": "ru-pro-3",
+      "topic": "Daily Conversation",
+      "difficulty": "A1",
+      "question_native": "Во сколько открывается магазин?",
+      "question_en": "At what time does the store open?",
+      "question_words": [
+        {
+          "word": "Во",
+          "pron": "vo",
+          "syl_pairs": [{ "native_seg": "Во", "latin_syl": "vo" }],
+          "meaning": "at",
+          "role": "grammar"
+        },
+        {
+          "word": "сколько",
+          "pron": "SKOL-ko",
+          "syl_pairs": [
+            { "native_seg": "сколь", "latin_syl": "SKOL" },
+            { "native_seg": "ко", "latin_syl": "ko" }
+          ],
+          "meaning": "what time",
+          "role": "grammar"
+        },
+        {
+          "word": "открывается",
+          "pron": "ot-kry-VA-yet-sya",
+          "syl_pairs": [
+            { "native_seg": "от", "latin_syl": "ot" },
+            { "native_seg": "кры", "latin_syl": "kry" },
+            { "native_seg": "ва", "latin_syl": "VA" },
+            { "native_seg": "ет", "latin_syl": "yet" },
+            { "native_seg": "ся", "latin_syl": "sya" }
+          ],
+          "meaning": "opens",
+          "role": "vocab"
+        },
+        {
+          "word": "магазин",
+          "pron": "ma-ga-ZIN",
+          "syl_pairs": [
+            { "native_seg": "ма", "latin_syl": "ma" },
+            { "native_seg": "га", "latin_syl": "ga" },
+            { "native_seg": "зин", "latin_syl": "ZIN" }
+          ],
+          "meaning": "store / shop",
+          "role": "vocab"
+        }
+      ],
+      "answer_native": "Он открывается в девять утра.",
+      "answer_en": "It opens at nine in the morning.",
+      "answer_words": [
+        {
+          "word": "Он",
+          "pron": "on",
+          "syl_pairs": [{ "native_seg": "Он", "latin_syl": "on" }],
+          "meaning": "it",
+          "role": "grammar"
+        },
+        {
+          "word": "открывается",
+          "pron": "ot-kry-VA-yet-sya",
+          "syl_pairs": [
+            { "native_seg": "от", "latin_syl": "ot" },
+            { "native_seg": "кры", "latin_syl": "kry" },
+            { "native_seg": "ва", "latin_syl": "VA" },
+            { "native_seg": "ет", "latin_syl": "yet" },
+            { "native_seg": "ся", "latin_syl": "sya" }
+          ],
+          "meaning": "opens",
+          "role": "vocab"
+        },
+        {
+          "word": "в",
+          "pron": "v",
+          "syl_pairs": [{ "native_seg": "в", "latin_syl": "v" }],
+          "meaning": "at",
+          "role": "grammar"
+        },
+        {
+          "word": "девять",
+          "pron": "DE-vyat",
+          "syl_pairs": [
+            { "native_seg": "де", "latin_syl": "DE" },
+            { "native_seg": "вять", "latin_syl": "vyat" }
+          ],
+          "meaning": "nine",
+          "role": "vocab"
+        },
+        {
+          "word": "утра",
+          "pron": "u-TRA",
+          "syl_pairs": [
+            { "native_seg": "у", "latin_syl": "u" },
+            { "native_seg": "тра", "latin_syl": "TRA" }
+          ],
+          "meaning": "in the morning",
+          "role": "vocab",
+          "ending_note": {
+            "end_chars": "а",
+            "tag": "of",
+            "meaning": "Genitive ending \"-а\" (= of the morning / AM)"
+          }
+        }
+      ],
+      "vocab_highlights": [
+        { "word": "магазин", "pron": "ma-ga-ZIN", "meaning": "store / shop" },
+        { "word": "открывается", "pron": "ot-kry-VA-yet-sya", "meaning": "opens" },
+        { "word": "утра", "pron": "u-TRA", "meaning": "in the morning" }
+      ]
+    }
+  ]
+}
