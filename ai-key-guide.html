@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nootgo — How to Get &amp; Add Your AI Key</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px; color: #0f172a; background: #f8fafc; line-height: 1.65; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; box-shadow: 0 4px 16px rgba(15,23,42,0.05); }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { font-size: 18px; margin-top: 24px; color: #0369a1; }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 18px; }
+    .note { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 12px 14px; font-size: 14px; color: #1e3a8a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+    .provider { border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px; background: #f8fafc; }
+    .provider a { display: inline-block; margin-top: 6px; color: #2563eb; font-weight: 700; text-decoration: none; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>How to Get &amp; Add Your AI Key in Nootgo</h1>
+    <p class="meta">Updated: December 29, 2026 · App Package: <code>com.arunyadav.lurnlang.offline</code></p>
+
+    <div class="note">
+      <strong>Bring Your Own Key (BYO Key):</strong> Nootgo AI Max lets you use your own <strong>free or paid Groq, Grok (xAI), Gemini, or Ollama key</strong>. Your key is stored privately on your device only and sent directly over HTTPS to your chosen provider — never to Nootgo servers.
+    </div>
+
+    <h2>Step 1 — Pick a Provider &amp; Create a Key</h2>
+    <div class="grid">
+      <div class="provider">
+        <strong>Google Gemini (Best Free Grammar)</strong><br />
+        Very strong across all 8 languages with native JSON mode.<br />
+        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Get Gemini Key &rarr;</a>
+      </div>
+      <div class="provider">
+        <strong>Groq (Fast Free Tier)</strong><br />
+        Keys start with <code>gsk_</code>. Endpoint auto-fills.<br />
+        <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Get Groq Key &rarr;</a>
+      </div>
+      <div class="provider">
+        <strong>xAI Grok</strong><br />
+        Keys start with <code>xai-</code>. Endpoint auto-fills.<br />
+        <a href="https://console.x.ai/" target="_blank" rel="noopener">Get Grok Key &rarr;</a>
+      </div>
+      <div class="provider">
+        <strong>Ollama (Cloud or Local PC)</strong><br />
+        Cloud uses <code>https://ollama.com/v1</code>; Local needs an HTTPS tunnel on Android.<br />
+        <a href="https://ollama.com/" target="_blank" rel="noopener">Open Ollama &rarr;</a>
+      </div>
+    </div>
+
+    <h2>Step 2 — Add the Key Inside Nootgo</h2>
+    <ol>
+      <li>Open <strong>Nootgo &rsaquo; Learn</strong> and tap the blue <strong>AI</strong> pill at the top right (or <strong>&#9776; &rsaquo; AI Settings</strong>).</li>
+      <li>Choose <strong>&#9889; Groq/Grok</strong>, <strong>&#129433; Ollama</strong>, or <strong>&#10024; Gemini</strong>.</li>
+      <li>Paste your API key — the Endpoint URL and recommended model auto-fill automatically.</li>
+      <li>Tap <strong>Save &amp; Test</strong>. You should see <em>&ldquo;Saved &amp; connected &#10003;&rdquo;</em>.</li>
+    </ol>
+
+    <h2>Step 3 — Generate &amp; Save Custom Checkpoints</h2>
+    <ol>
+      <li>Tap a quick prompt preset (e.g., <strong>Airport</strong>, <strong>Restaurant</strong>, <strong>Hotel</strong>) or type a short request (up to 320 characters).</li>
+      <li>Select <strong>GK Q&amp;A</strong>, <strong>Grammar</strong> (with tense presets like <strong>Mix</strong>, <strong>Present</strong>, <strong>Past</strong>, <strong>Continuous</strong>), or <strong>Both</strong>.</li>
+      <li>Choose <strong>6</strong>, <strong>9</strong> (recommended), or <strong>12</strong> items per run. Turn <strong>Replace old AI checkpoint</strong> OFF to stack up to <strong>50 saved GK + 50 Grammar</strong> lessons below your built-in 20 checkpoints.</li>
+      <li>Generated lessons automatically appear in <strong>Skill Test</strong>, <strong>60s Lightning</strong>, and <strong>Syllable Lab</strong>. Tap <strong>Factory Mode</strong> anytime to clear custom AI lessons while keeping your subscription, account, XP, and streaks intact.</li>
+    </ol>
+
+    <h2>Important Notes</h2>
+    <ul>
+      <li>Free API tiers (Groq, Gemini) enforce rate limits (requests/tokens per minute and per day) controlled by each provider.</li>
+      <li>Never share or screenshot your API key. You can remove it anytime via <strong>Profile &rsaquo; Delete Account &amp; Erase Data</strong>.</li>
+      <li>See our <a href="./privacy-policy.html">Privacy Policy</a> and <a href="./terms.html">Terms of Service</a>.</li>
+    </ul>
+  </div>
+</body>
+</html>
